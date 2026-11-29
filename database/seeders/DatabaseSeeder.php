@@ -249,5 +249,7 @@ Staff: oven and delivery updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
